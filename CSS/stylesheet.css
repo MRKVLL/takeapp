@@ -1,0 +1,996 @@
+body {
+  background-image: url("../Foto/bg.png");
+  /*background-repeat: no-repeat;*/
+  background-size: cover;
+}
+
+.informazioniProfilo {
+  background-color: #0c3b55;
+}
+
+.form {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 4%;
+  width: 26%;
+  flex-shrink: 0;
+  border-radius: 14px;
+  border: 3px solid #fff;
+  background: rgba(252, 252, 252, 0.76);
+}
+
+input {
+  width: 300px;
+  height: 30px;
+  border-radius: 5px;
+}
+
+textarea {
+  resize: none;
+}
+
+i {
+  color: #ffffff;
+  align-items: center;
+}
+
+i.locationCreate {
+  width: 1rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+input,
+div,
+::placeholder {
+  font-family: Inter;
+}
+
+.pages a {
+  display: -webkit-inline-box;
+  text-decoration: none;
+  color: white;
+}
+
+.pages i {
+  padding-right: 8px;
+}
+
+.home h1,
+.home h2,
+.home h3 {
+  color: #ffffff;
+}
+
+.form .name,
+.form .surname,
+.form .email,
+.form .password,
+.form .passwordConf,
+.form .token,
+.filters .filterTripTitle,
+.filters .filterTripOwner,
+.filters .filterTripDest {
+  color: rgba(0, 135, 210, 0.6);
+}
+
+.form .name::placeholder,
+.form .surname::placeholder,
+.form .email::placeholder,
+.form .password::placeholder,
+.form .passwordConf::placeholder,
+.form .token::placeholder {
+  color: rgba(0, 135, 210, 0.6);
+}
+
+.form .name,
+.form .surname {
+  width: 49%;
+  height: 43.2px;
+  flex-shrink: 0;
+  border-radius: 3px;
+  border: 1.5px solid rgba(0, 135, 210, 0.6);
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: 2px 2px 2.4px 0px rgba(0, 0, 0, 0.07) inset;
+}
+
+.form .password,
+.form .passwordConf {
+  margin-top: 11px;
+  width: 90%;
+  height: 43.2px;
+  flex-shrink: 0;
+  border-radius: 3px;
+  border: 1.5px solid rgba(0, 135, 210, 0.6);
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: 2px 2px 2.4px 0px rgba(0, 0, 0, 0.07) inset;
+}
+
+.form .email,
+.form .token {
+  margin-top: 11px;
+  width: 100%;
+  height: 43.2px;
+  flex-shrink: 0;
+  border-radius: 3px;
+  border: 1.5px solid rgba(0, 135, 210, 0.6);
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: 2px 2px 2.4px 0px rgba(0, 0, 0, 0.07) inset;
+}
+
+.filters .filterTripTitle,
+.filters .filterTripOwner,
+.filters .filterTripDest {
+  border-radius: 3px;
+  border: 1.5px solid rgba(0, 135, 210, 0.6);
+  box-shadow: 2px 2px 2.4px 0px rgba(0, 0, 0, 0.07) inset;
+  color: rgb(3, 3, 3);
+  background-color: rgb(215, 215, 215);
+  opacity: 1;
+}
+
+.filters .filterTripSubmit {
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 4px 4px 16.8px 0px rgba(250, 234, 5, 0.11) inset,
+    0px 4px 9.7px 0px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  font-size: 20px;
+  font-weight: 750;
+  border-color: #ffffff04;
+}
+
+.button {
+  margin-top: 40px;
+  width: 30%;
+}
+
+.logo {
+  width: 40%;
+}
+
+.form .submit,
+.popup-inner .accept {
+  margin-top: 11px;
+  width: 149px;
+  height: 49px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 4px 4px 16.8px 0px rgba(250, 234, 5, 0.11) inset,
+    0px 4px 9.7px 0px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  font-size: 20px;
+  font-weight: 750;
+  border-color: #ffffff04;
+}
+
+.form .show {
+  position: relative;
+  width: 8%;
+  height: 10%;
+}
+
+.table1,
+.colonnaUtente {
+  background-color: #ffffff;
+  border: 3px solid black;
+  box-shadow: 10px 5px 10px rgba(0, 0, 0, 0.25);
+}
+.colonnaUtente {
+  height: 20vh;
+  width: 20vw;
+}
+.rigaProfilImg {
+  border: 2px solid black;
+  height: 20vh;
+}
+.rigaProfilDescr {
+  border: 2px solid black;
+  height: 50vh;
+  width: 10vw;
+}
+
+.div-centrale {
+  text-align: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(252, 252, 252, 0.84);
+}
+
+.slogan {
+  font-size: 700;
+  color: #219bc2;
+}
+
+.options {
+  display: flex;
+  align-items: center;
+  margin-top: 5%;
+}
+
+.rememberMe {
+  display: flex;
+  align-items: center;
+}
+
+.options .rememberMeText {
+  margin-top: 18%;
+  display: flex;
+  align-items: center;
+}
+
+.options .rememberMeCheck {
+  width: 40%;
+}
+
+.forgotPassword {
+  margin-left: auto;
+  text-align: right;
+}
+
+.options .forgotPasswordLink {
+  margin-top: 18%;
+  margin-left: 5%;
+  font-size: 700;
+  display: flex;
+}
+
+.btnAccept {
+  border-radius: 11px;
+  border: 2px solid rgba(21, 127, 160, 0.6);
+  background-color: #219bc2;
+  box-shadow: 0px 4px 10.7px 0px rgba(0, 0, 0, 0.25);
+  position: relative;
+  margin-left: 45%;
+}
+.viaggioTitolo {
+  font-size: 50;
+  font-weight: 700;
+}
+
+.viaggioMeta {
+  font-size: 30px;
+}
+
+.viaggioBox {
+  flex: 0.5;
+  position: absolute;
+  margin-top: 320px;
+  margin-left: 20%;
+  margin-right: 3%;
+}
+
+.viaggioDesc {
+  font-size: 20px;
+}
+
+.dettagliViaggio {
+  display: flex;
+  flex-direction: row;
+}
+
+.sideNav {
+  min-width: 18%;
+  text-align: center;
+  border: 3px solid #e9e9e9;
+  background: rgba(252, 252, 252, 0.84);
+  height: 100vh;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.profilePic {
+  border-radius: 50%;
+  margin-top: 10%;
+  width: 75%;
+}
+
+.profileDesc {
+  margin-top: 20%;
+  text-align: center;
+}
+
+.profileText {
+  text-align: left;
+  margin-left: 10%;
+  margin-right: 10%;
+}
+
+.divInserisciEmail {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 4%;
+  max-width: 26%;
+  flex-shrink: 0;
+  border-radius: 14px;
+  border: 3px solid #e9e9e9;
+  background: rgba(252, 252, 252, 0.84);
+  text-align: center;
+}
+
+/*.email {
+    margin-top: 11px;
+    width: 100%;
+    height: 43.2px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    border: 2px solid rgba(21, 127, 160, 0.60);
+    background: #219BC2;
+    box-shadow: 0px 4px 10.7px 0px rgba(0, 0, 0, 0.25);
+}*/
+
+.invia {
+  margin-top: 11px;
+  width: 149px;
+  height: 49px;
+  flex-shrink: 0;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 4px 4px 16.8px 0px rgba(250, 234, 5, 0.11) inset,
+    0px 4px 9.7px 0px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  font-size: 20px;
+  font-weight: 750;
+  border-color: #ffffff04;
+}
+
+.divInserisciNuovaPassword {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 4%;
+  max-width: 26%;
+  flex-shrink: 0;
+  border-radius: 14px;
+  border: 3px solid #e9e9e9;
+  background: rgba(252, 252, 252, 0.84);
+  text-align: center;
+}
+
+.latDiv {
+  width: 15%;
+  min-height: 100vh;
+  background: rgba(252, 252, 252);
+  position: fixed;
+  bottom: 0px;
+  left: 0px;
+  margin-top: 20%;
+  border: 4px solid rgba(221, 221, 221, 0.42);
+  background: #071c27;
+  box-shadow: 7px 4px 56.8px 0px rgba(0, 0, 0, 0.25);
+}
+
+.toggleDiv {
+  width: 40%;
+  margin: 5%;
+}
+
+.pages {
+  margin: 5%;
+  color: #ffffff;
+}
+
+.divPages {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+}
+
+.textPages {
+  height: 3vh;
+  text-align: end;
+}
+
+.divSettings {
+  position: fixed;
+  bottom: 0;
+}
+
+.menu {
+  margin-left: 16%;
+  margin-top: 1%;
+  width: 84%;
+  height: 100%;
+}
+
+.content {
+  display: flex;
+  max-height: 630px;
+  margin-left: 2%;
+  margin-top: 4%;
+  justify-content: center;
+}
+
+.configuration {
+  background-color: #071c27;
+  width: 46%;
+  height: 40.3rem;
+  display: flex;
+  padding-top: 2%;
+  padding-bottom: 2%;
+  padding-left: 2%;
+  padding-right: 2%;
+  color: white;
+  border-radius: 14px;
+  border: 4px solid rgba(80, 79, 79, 0.42);
+  margin-right: 3%;
+  display: inline-block;
+}
+
+.fotoPing {
+  margin-left: 2%;
+  border-radius: 4px;
+}
+
+.nameDest {
+  color: black;
+  text-align: center;
+  margin-top: 2%;
+  margin-left: 10%;
+  font-weight: bold;
+  font-size: 25px;
+}
+
+.cuore {
+  margin-left: 300%;
+  margin-top: 30%;
+}
+
+.segnalibro {
+  margin-left: 350%;
+  margin-top: 30%;
+}
+
+.numeroLike {
+  color: black;
+  font-size: 12px;
+  text-align: center;
+  margin-left: 325%;
+}
+
+.numeroSalvati {
+  color: black;
+  font-size: 12px;
+  text-align: center;
+  margin-left: 370%;
+}
+
+.viaggievalutazione {
+  display: flex;
+}
+
+.viaggi {
+  display: flex;
+}
+
+.valutazione {
+  display: flex;
+}
+
+.imageInfo {
+  background-color: #ffffffe5;
+  height: 60px;
+  margin-top: 76%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  border-radius: 0px 0px 10px 10px;
+}
+
+.outputImage {
+  background-image: url("../Foto/Destinazioni/AbuDhabi.png");
+  width: 46%;
+  display: flex;
+  padding-top: 2%;
+  color: white;
+  border-radius: 14px;
+  border: 4px solid rgba(80, 79, 79, 0.42);
+  margin-right: 3%;
+  display: inline-block;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.image {
+  width: 46%;
+}
+
+.titleCreazioneViaggio {
+  font-weight: bold;
+  color: white;
+  font-size: 50px;
+  margin-top: 5%;
+  text-align: center;
+}
+
+/*.search .menu{
+    display: flex;
+}*/
+
+.home .hello {
+  font-size: 20;
+}
+
+.home .phrase {
+  font-weight: 700;
+  font-size: 30;
+}
+
+.sliderPhrase {
+  font-weight: 700;
+}
+
+.slider-container {
+  overflow: hidden;
+  width: 100%;
+}
+
+.slider {
+  display: flex;
+  transition: transform 0.5s ease;
+  width: 30%;
+}
+
+.home .destTiles {
+  position: relative;
+  flex: 0 0 auto;
+  padding: 10px;
+  margin-right: 5%;
+  margin-top: 3%;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 320px;
+  height: 180px;
+  background-size: cover;
+}
+
+.home .destination {
+  background-image: url("../Foto/destinazioneSample.jpg");
+}
+
+.home .destInfo {
+  position: absolute;
+  width: 100.2%;
+  height: 23%;
+  margin-top: 8.1em;
+  border-radius: 0px 0px 10px 10px;
+  border-right: 2px solid rgba(212, 212, 212, 0.45);
+  border-bottom: 2px solid rgba(212, 212, 212, 0.45);
+  border-left: 2px solid rgba(212, 212, 212, 0.45);
+  background: linear-gradient(
+    92deg,
+    rgba(253, 253, 253, 0.97) 0.91%,
+    rgba(253, 253, 253, 0.82) 100.33%
+  );
+  margin-left: -0.7em;
+  line-height: 2.5em;
+  display: flex;
+  align-items: center;
+}
+
+.home .fa-location-pin {
+  transform: translate(0.25em);
+}
+
+.home .destText {
+  transform: translate(0.5em, 0.5em);
+  color: black;
+}
+
+.destInfo i {
+  color: #071c27;
+}
+
+.home .destInteractions {
+  display: flex;
+  margin-left: auto;
+  margin-right: 2%;
+  margin-top: 9%;
+}
+
+.destInteractions p {
+  font-size: 12px;
+  margin-top: -1em;
+  margin-left: 0.5em;
+}
+
+.home .fa-bookmark {
+  margin-left: 2.7em;
+}
+
+.home .tripSlider,
+.profile .tripSlider {
+  height: 280px;
+  margin-top: 1%;
+}
+
+.home .tripTiles,
+.profile .tripTiles {
+  position: relative;
+  flex: 0 0 auto;
+  padding: 10px;
+  margin-right: 5%;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 210px;
+  height: 100%;
+  background-size: cover;
+}
+
+.home .tripData,
+.profile .tripData {
+  position: absolute;
+  width: 100.8%;
+  height: 20%;
+  margin-top: 13.4em;
+  border-radius: 0px 0px 10px 10px;
+  border-right: 2px solid rgba(212, 212, 212, 0.45);
+  border-bottom: 2px solid rgba(212, 212, 212, 0.45);
+  border-left: 2px solid rgba(212, 212, 212, 0.45);
+  background: linear-gradient(
+    92deg,
+    rgba(253, 253, 253, 0.97) 0.91%,
+    rgba(253, 253, 253, 0.82) 100.33%
+  );
+  margin-left: -0.7em;
+}
+
+.home .tripTitle,
+.profile .tripTitle {
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.home .tripOwner,
+.profile .tripOwner {
+  font-weight: 400;
+  font-size: 16px;
+  margin-top: -44px;
+}
+
+.profile .tripSlider p {
+  color: black;
+}
+
+.fa-location-pin {
+  color: #071c27;
+  border-top: 0vh;
+}
+
+.home .divSlider {
+  margin-top: 3%;
+}
+
+.search .tripRow {
+  display: flex;
+}
+
+.search .trip {
+  display: flex;
+  border: 4px solid rgba(221, 221, 221, 0.42);
+  border-radius: 14px;
+  background: linear-gradient(
+    176deg,
+    rgba(251, 251, 251, 0.95) 0%,
+    rgba(251, 251, 251, 0.84) 101.98%
+  );
+  box-shadow: 7px 4px 56.8px 0px rgba(0, 0, 0, 0.25);
+  width: 48%;
+  height: 230px;
+  margin-bottom: 1%;
+  cursor: pointer;
+  margin-right: 2%;
+}
+
+.search .tripImg {
+  width: 25%;
+  border-radius: 14px 0px 0px 14px;
+  background-size: cover;
+}
+
+.search .tripInfo {
+  margin-left: 2%;
+  display: inline-block;
+}
+
+.filters .filterTripTitle,
+.filters .filterTripOwner,
+.filters .filterTripDest,
+.filters .filterTripSubmit {
+  width: 98%;
+  margin-bottom: 2%;
+}
+
+.popup {
+  background-color: #082535;
+  opacity: 0;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: -1;
+  border-radius: 14px;
+  border: 2px solid #616d74;
+
+  transition: all 0.1s ease-in-out;
+
+  width: auto;
+  height: auto;
+  min-width: 40%;
+  max-width: 60%;
+}
+
+.popup-inner {
+  margin: 5%;
+  position: relative;
+  color: white;
+}
+
+.header {
+  display: flex;
+  justify-content: flex-end;
+  color: white;
+}
+
+#closePopup {
+  margin-left: auto;
+  color: #fff;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.accept {
+  display: block;
+  margin-top: 5%;
+  margin: 0 auto;
+}
+
+.popup-inner .bio,
+.popup-inner .header,
+.popup-inner .about {
+  color: #fff;
+}
+
+.popup-inner .bio {
+  margin-top: 5%;
+}
+
+.popup.open {
+  opacity: 1;
+  z-index: 999;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(10px);
+  z-index: 999;
+  display: none;
+}
+
+.createTrip {
+  background-color: #219bc2;
+  border: 1px solid #082535;
+  display: block;
+  height: 60px;
+  width: 60px;
+  border-radius: 50%;
+
+  position: fixed;
+  right: 2%;
+  bottom: 2%;
+}
+
+textarea.descViaggio {
+  width: 100%;
+}
+
+.profilo h1 {
+  font-weight: bold;
+  font-size: 30;
+  margin-bottom: 2%;
+}
+
+.profilo h1,
+.profilo p {
+  color: white;
+}
+
+.headerProfilo {
+  margin-bottom: 4%;
+}
+
+.informazioniPrincipali {
+  display: flex;
+}
+
+.imgProfilo {
+  border-radius: 50%;
+  border: 2px solid white;
+  width: 30%;
+}
+
+.nomeProfilo .textUsername {
+  display: flex;
+  width: 100%;
+  font-size: 30px;
+  margin-left: -170%;
+  margin-top: 28%;
+}
+
+.profileInfo {
+  display: flex;
+  margin-left: 0%;
+  width: 5px;
+}
+
+.profileInfo .divViaggi {
+  display: flex;
+  margin-right: 30%;
+  margin-left: 7000%;
+}
+
+.divViaggi .textViaggi {
+  margin-top: auto;
+  margin-bottom: auto;
+  margin-right: 10%;
+}
+
+.divViaggi .numViaggi {
+  font-size: 40px;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.profileInfo .divIscrizione {
+  display: flex;
+  margin-left: 800%;
+}
+
+.divIscrizione .textIscrizione {
+  margin-top: auto;
+  margin-bottom: auto;
+  margin-right: 10%;
+}
+
+.divIscrizione .numIscrizione {
+  font-size: 40px;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+div.subtitle {
+  margin-top: 5%;
+}
+
+.settings p {
+  color: white;
+}
+
+.settings .settingsTitle {
+  margin-top: 3%;
+  color: white;
+  font-weight: 700;
+}
+
+.settings .divModifyProfile {
+  background-color: #0c3b55;
+  border-radius: 6px;
+}
+
+.settings .logoutSetting {
+  color: red;
+}
+
+.settings .divProfileDataSetting {
+  border-bottom: 1px solid #e9e9e9;
+  display: flex;
+  width: 45%;
+  margin-right: 5%;
+}
+
+.settings .profileTextSetting,
+.settings .profileDataSetting {
+  margin-top: 16px;
+}
+
+.settings .profileDataSetting {
+  margin-left: 1%;
+  width: 75%;
+}
+
+.settings .rowSettings {
+  display: flex;
+}
+
+.settings .modifyDataBtn,
+.settings .showPassBtn {
+  border: 1px solid #219bc2;
+  background: none;
+  color: white;
+  height: 60%;
+  margin-top: 9px;
+  margin-right: 9%;
+  border-radius: 12px;
+}
+
+.settings .modifyDataBtn:hover,
+.settings .showPassBtn:hover {
+  background-color: #219bc2;
+  border: 2px solid #044f68;
+}
+
+.settings .logoutBtn {
+  display: -webkit-inline-box;
+  width: 8%;
+  border: 1px solid red;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 1%;
+}
+
+.settings .deleteAccountBtn {
+  display: -webkit-inline-box;
+  width: 112%;
+  border: 1px solid red;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 1%;
+}
+
+.settings .logoutBtn:hover,
+.settings .deleteAccountBtn:hover {
+  background-color: red;
+  border: 2px solid rgb(107, 0, 0);
+}
+
+.logoutBtn .fa-door-open,
+.deleteAccountBtn .fa-x {
+  margin: auto;
+  margin-left: 60%;
+  margin-top: 6px;
+}
+
+.deleteAccountBtn .fa-x {
+  margin-top: 7px;
+}
+
+.logoutBtn .logoutText,
+.deleteAccountBtn .deleteAccountText {
+  margin-left: 40%;
+  margin: auto;
+  font-size: 20px;
+}
+
+.deleteAccountBtn .deleteAccountText {
+  margin-left: 8%;
+}
+
+.settings .inputModifyName{
+  background-color: #219bc2;
+  color: white;
+  border: 1px solid #071c27;
+  margin-left: 2%;
+  margin-right: 50%;
+  margin-top: 12px;
+  width: 25%;
+}

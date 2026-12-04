@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+  <script src="https://kit.fontawesome.com/2053976f95.js" crossorigin="anonymous"></script>
+
+  <script src="/JS/settings.js" defer></script>
+  <link href="../CSS/stylesheet.css" rel="stylesheet" type="text/css">
+
+  <link rel="icon" href="../Foto/Logo.png" type="image/x icon">
+
+  <title>Impostazioni</title>
+</head>
+
+<body class="settings">
+  <div class="latDiv">
+    <img class="logo" src="/Foto/Logo.png" alt="Logo" />
+
+    <div class="pages">
+      <div class="divPages divHome">
+        <a href="https://www.takeapp.it/HTML/home">
+          <i class="fas fa-house"></i>
+          <p class="textPages home">Home</p>
+        </a>
+      </div>
+      <div class="divPages divSearch">
+        <a href="https://www.takeapp.it/HTML/search">
+          <i class="fas fa-magnifying-glass"></i>
+          <p class="textPages search">Cerca</p>
+        </a>
+      </div>
+      <div class="divPages divChat">
+        <a href="">
+          <i class="fas fa-comments"></i>
+          <p class="textPages chat">Chat</p>
+        </a>
+      </div>
+      <div class="divPages divActivities">
+        <a href="">
+          <i class="fas fa-heart"></i>
+          <p class="textPages activities">Attività</p>
+        </a>
+      </div>
+      <div class="divPages divProfile">
+        <a href="https://www.takeapp.it/HTML/profilo">
+          <i class="fas fa-user"></i>
+          <p class="textPages profile">Profilo</p>
+        </a>
+      </div>
+      <div class="divPages divSettings">
+        <a href="">
+          <i class="fas fa-gear"></i>
+          <p class="textPages settings">Impostazioni</p>
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="menu">
+
+    <div id="modifyProfileMenu" class="modifyProfileMenu">
+
+      <h1 class="settingsTitle modifyProfileTitle">Modifica profilo</h1>
+
+      <div class="rowSettings">
+
+        <div class="divProfileDataSetting" id="divNameSetting">
+          <p class="profileTextSetting nomeSetting" id="nameTextSetting">Nome: </p>
+          <p class="profileDataSetting nomeSetting" id="nomeSetting">Mirko</p>
+          <button class="modifyDataBtn" id="modifyNameBtn">Modifica</button>
+        </div>
+
+        <div class="divProfileDataSetting">
+          <p class="profileTextSetting cognomeSetting">Cognome: </p>
+          <p class="profileDataSetting cognomeSetting" id="cognomeSetting">Villa</p>
+          <button class="modifyDataBtn" id="modifySurnameBtn">Modifica</button>
+        </div>
+
+      </div>
+
+      <div class="rowSettings">
+
+        <div class="divProfileDataSetting">
+          <p class="profileTextSetting emailSetting">Email: </p>
+          <p class="profileDataSetting emailSetting" id="emailSetting">Mirko2005villa@gmail.com</p>
+          <button class="modifyDataBtn" id="modifyEmailBtn">Modifica</button>
+        </div>
+
+        <div class="divProfileDataSetting">
+          <p class="profileTextSetting sessoSetting">Sesso: </p>
+          <p class="profileDataSetting sessoSetting" id="sessoSetting">Maschio</p>
+          <button class="modifyDataBtn" id="modifySexBtn">Modifica</button>
+        </div>
+
+      </div>
+
+      <div class="rowSettings">
+
+        <div class="divProfileDataSetting">
+          <p class="profileTextSetting bioSetting">Bio: </p>
+          <p class="profileDataSetting bioSetting" id="bioSetting">Bio d'esempio Bio d'esempio Bio d'esempio Bio
+            d'esempio
+            Bio d'esempio Bio d'esempio Bio d'esempio Bio d'esempio Bio d'esempio Bio d'esempio Bio d'esempio Bio
+            d'esempio Bio d'esempio Bio d'esempio Bio d'esempio Bio d'esempio Bio d'esempio Bio d'esempio Bio d'esempio
+          </p>
+          <button class="modifyDataBtn" id="modifyBioBtn">Modifica</button>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div id="securityMenu" class="securityMenu">
+
+      <h1 class="settingsTitle securityTitle">Sicurezza</h1>
+
+      <div class="rowSettings">
+
+        <div class="divProfileDataSetting">
+          <p class="profileTextSetting nomeSetting">Password: </p>
+          <p class="profileDataSetting nomeSetting" id="nomeSetting"></p>
+          <button class="showPassBtn" id="showPassBtn">Mostra</button>
+          <button class="modifyDataBtn" id="modifyDataBtn">Modifica</button>
+        </div>
+
+        <div class="deleteAccountDiv">
+          <div class="deleteAccountBtn" id="deleteAccountBtn">
+            <i class="fa-solid fa-x"></i>
+            <p class="deleteAccountText" id="deleteAccountText">Elimina account</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div id="logoutMenu" class="logoutMenu">
+
+      <h1 class="settingsTitle securityTitle">Logout</h1>
+
+      <div class="rowSettings">
+
+        <div class="logoutBtn" id="logoutBtn">
+          <i class="fa-solid fa-door-open"></i>
+          <p class="logoutText" id="logoutText">Logout</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+
+</html>

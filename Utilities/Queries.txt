@@ -1,0 +1,13 @@
+----CREAZIONE VW VIAGGIO----
+SELECT Viaggi.ID, Destinazioni.Destinazione, CONCAT(Utenti.Nome, ' ', Utenti.Cognome) AS Proprietario, Viaggi.Inizio, Viaggi.Fine, Viaggi.Foto, Viaggi.DataCreazione
+FROM Viaggi
+JOIN Destinazioni ON Viaggi.Destinazione = Destinazioni.ID
+JOIN Utenti ON Viaggi.Proprietario = Utenti.ID;
+
+----CREAZIONE VH PARTECIPANTI----
+SELECT PartecipantiViaggio.id, Viaggi_vw.Destinazione, Utenti.Email
+FROM PartecipantiViaggio
+JOIN Viaggi_vw ON PartecipantiViaggio.Viaggio_ID = Viaggi_vw.ID
+JOIN Utenti ON PartecipantiViaggio.Partecipante_ID = Utenti.ID
+
+
